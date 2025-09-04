@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Results - Alex School</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <i class="fas fa-graduation-cap"></i>
+                <span>Alex School</span>
+            </div>
+            <ul class="nav-menu" id="nav-menu">
+                <li><a href="../index.html" class="nav-link">Home</a></li>
+                <li><a href="attendance.html" class="nav-link">Attendance</a></li>
+                <li><a href="fees.html" class="nav-link">School Fees</a></li>
+                <li><a href="results.html" class="nav-link active">Results</a></li>
+                <li><a href="students.html" class="nav-link">Students</a></li>
+                <li><a href="teachers.html" class="nav-link">Teachers</a></li>
+            </ul>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="header-background">
+            <div class="floating-shapes">
+                <div class="shape shape-1"></div>
+                <div class="shape shape-2"></div>
+                <div class="shape shape-3"></div>
+                <div class="shape shape-4"></div>
+            </div>
+        </div>
+        <div class="container">
+            <div class="header-content" data-aos="fade-up">
+                <h1 class="page-title gradient-text">Results Inquiry</h1>
+                <p class="page-subtitle">Check student academic performance and grades</p>
+                <div class="breadcrumb">
+                    <a href="../index.html"><i class="fas fa-home"></i> Home</a>
+                    <span><i class="fas fa-chevron-right"></i></span>
+                    <span>Results</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Search Section -->
+    <section class="results-search">
+        <div class="container">
+            <div class="search-container" data-aos="slide-up" data-aos-delay="200">
+                <div class="search-card">
+                    <div class="search-header">
+                        <div class="search-icon">
+                            <i class="fas fa-search"></i>
+                        </div>
+                        <h3>Student Results Lookup</h3>
+                        <p>Enter student ID to view academic performance and grades</p>
+                    </div>
+                    
+                    <div class="search-form">
+                        <div class="input-group">
+                            <div class="input-icon">
+                                <i class="fas fa-id-card"></i>
+                            </div>
+                            <input type="text" id="student-id" class="search-input" placeholder="Enter Student ID (e.g., STU001)" maxlength="10">
+                            <button class="search-btn" onclick="searchResults()">
+                                <i class="fas fa-search"></i>
+                                Search
+                            </button>
+                        </div>
+                        
+                        <div class="search-suggestions">
+                            <p>Try these sample IDs:</p>
+                            <div class="suggestion-tags">
+                                <span class="suggestion-tag" onclick="document.getElementById('student-id').value='STU001'">STU001</span>
+                                <span class="suggestion-tag" onclick="document.getElementById('student-id').value='STU002'">STU002</span>
+                                <span class="suggestion-tag" onclick="document.getElementById('student-id').value='STU003'">STU003</span>
+                                <span class="suggestion-tag" onclick="document.getElementById('student-id').value='STU004'">STU004</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Results Display -->
+    <section class="results-display">
+        <div class="container">
+            <div id="results-container" class="results-container">
+                <div class="no-results-state" data-aos="fade-up">
+                    <div class="no-results-icon">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <h3>Ready to Search</h3>
+                    <p>Enter a student ID above to view their academic results and performance analytics.</p>
+                    <div class="features-preview">
+                        <div class="feature-preview">
+                            <i class="fas fa-trophy"></i>
+                            <span>Grade Reports</span>
+                        </div>
+                        <div class="feature-preview">
+                            <i class="fas fa-chart-bar"></i>
+                            <span>Performance Analytics</span>
+                        </div>
+                        <div class="feature-preview">
+                            <i class="fas fa-medal"></i>
+                            <span>Class Rankings</span>
+                        </div>
+                        <div class="feature-preview">
+                            <i class="fas fa-calendar-check"></i>
+                            <span>Attendance Records</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Grade Scale -->
+    <section class="grade-scale">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <h2 class="section-title">Grading Scale</h2>
+                <p class="section-subtitle">Understanding our academic evaluation system</p>
+            </div>
+            
+            <div class="scale-grid" data-aos="slide-up" data-aos-delay="300">
+                <div class="scale-card grade-a">
+                    <div class="scale-grade">A</div>
+                    <div class="scale-range">90-100%</div>
+                    <div class="scale-label">Excellent</div>
+                    <div class="scale-description">Outstanding performance demonstrating mastery of all concepts</div>
+                </div>
+                
+                <div class="scale-card grade-b">
+                    <div class="scale-grade">B</div>
+                    <div class="scale-range">80-89%</div>
+                    <div class="scale-label">Good</div>
+                    <div class="scale-description">Above average performance with solid understanding</div>
+                </div>
+                
+                <div class="scale-card grade-c">
+                    <div class="scale-grade">C</div>
+                    <div class="scale-range">70-79%</div>
+                    <div class="scale-label">Satisfactory</div>
+                    <div class="scale-description">Meets basic requirements and expectations</div>
+                </div>
+                
+                <div class="scale-card grade-d">
+                    <div class="scale-grade">D</div>
+                    <div class="scale-range">60-69%</div>
+                    <div class="scale-label">Needs Improvement</div>
+                    <div class="scale-description">Below average performance requiring additional support</div>
+                </div>
+                
+                <div class="scale-card grade-f">
+                    <div class="scale-grade">F</div>
+                    <div class="scale-range">Below 60%</div>
+                    <div class="scale-label">Unsatisfactory</div>
+                    <div class="scale-description">Does not meet minimum requirements</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Academic Calendar -->
+    <section class="academic-calendar">
+        <div class="container">
+            <div class="calendar-content" data-aos="fade-up">
+                <div class="calendar-text">
+                    <h2>Academic Calendar</h2>
+                    <p>Stay updated with important academic dates, exam schedules, and result publication timelines.</p>
+                    
+                    <div class="calendar-events">
+                        <div class="calendar-event">
+                            <div class="event-date">
+                                <div class="event-month">Mar</div>
+                                <div class="event-day">15</div>
+                            </div>
+                            <div class="event-info">
+                                <h4>Mid-Term Exams Begin</h4>
+                                <p>First semester mid-term examinations start</p>
+                            </div>
+                        </div>
+                        
+                        <div class="calendar-event">
+                            <div class="event-date">
+                                <div class="event-month">Mar</div>
+                                <div class="event-day">25</div>
+                            </div>
+                            <div class="event-info">
+                                <h4>Mid-Term Results</h4>
+                                <p>Results published and available for inquiry</p>
+                            </div>
+                        </div>
+                        
+                        <div class="calendar-event">
+                            <div class="event-date">
+                                <div class="event-month">Jun</div>
+                                <div class="event-day">10</div>
+                            </div>
+                            <div class="event-info">
+                                <h4>Final Exams</h4>
+                                <p>End of semester final examinations</p>
+                            </div>
+                        </div>
+                        
+                        <div class="calendar-event">
+                            <div class="event-date">
+                                <div class="event-month">Jun</div>
+                                <div class="event-day">25</div>
+                            </div>
+                            <div class="event-info">
+                                <h4>Final Results</h4>
+                                <p>Final semester results and report cards</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="calendar-visual" data-aos="slide-left" data-aos-delay="300">
+                    <div class="calendar-stats">
+                        <div class="stat-item">
+                            <div class="stat-icon">
+                                <i class="fas fa-calendar-check"></i>
+                            </div>
+                            <div class="stat-info">
+                                <div class="stat-number">4</div>
+                                <div class="stat-label">Exam Sessions</div>
+                            </div>
+                        </div>
+                        
+                        <div class="stat-item">
+                            <div class="stat-icon">
+                                <i class="fas fa-clock"></i>
+                            </div>
+                            <div class="stat-info">
+                                <div class="stat-number">48</div>
+                                <div class="stat-label">Hours Notice</div>
+                            </div>
+                        </div>
+                        
+                        <div class="stat-item">
+                            <div class="stat-icon">
+                                <i class="fas fa-chart-line"></i>
+                            </div>
+                            <div class="stat-info">
+                                <div class="stat-number">95%</div>
+                                <div class="stat-label">Success Rate</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-background"></div>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <i class="fas fa-graduation-cap"></i>
+                        <span>Alex School</span>
+                    </div>
+                    <p>Empowering minds, shaping futures. Alex School is committed to providing world-class education with innovative teaching methods and state-of-the-art facilities.</p>
+                    <div class="social-links">
+                        <a href="#" class="social-link"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="../index.html">Home</a></li>
+                        <li><a href="attendance.html">Attendance</a></li>
+                        <li><a href="fees.html">School Fees</a></li>
+                        <li><a href="results.html">Results</a></li>
+                        <li><a href="students.html">Students</a></li>
+                        <li><a href="teachers.html">Teachers</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact Info</h4>
+                    <div class="contact-info">
+                        <div class="contact-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>123 Education Street, Learning City, LC 12345</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-phone"></i>
+                            <span>+1 (555) 123-4567</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <span>info@alexschool.edu</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-clock"></i>
+                            <span>Mon - Fri: 8:00 AM - 4:00 PM</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Alex School. All rights reserved. | Designed with ❤️ for Education</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating Action Button -->
+    <div class="fab-container">
+        <div class="fab-main">
+            <i class="fas fa-comments"></i>
+        </div>
+        <div class="fab-options">
+            <a href="https://wa.me/01066883114" class="fab-option" data-tooltip="WhatsApp">
+                <i class="fab fa-whatsapp"></i>
+            </a>
+            <a href="tel:+1234567890" class="fab-option" data-tooltip="Call Us">
+                <i class="fas fa-phone"></i>
+            </a>
+            <a href="mailto:info@alexacademy.edu" class="fab-option" data-tooltip="Email">
+                <i class="fas fa-envelope"></i>
+            </a>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="../js/script.js"></script>
+</body>
+</html>

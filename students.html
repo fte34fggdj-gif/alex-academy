@@ -1,0 +1,507 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Students - Alex School</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <i class="fas fa-graduation-cap"></i>
+                <span>Alex School</span>
+            </div>
+            <ul class="nav-menu" id="nav-menu">
+                <li><a href="../index.html" class="nav-link">Home</a></li>
+                <li><a href="attendance.html" class="nav-link">Attendance</a></li>
+                <li><a href="fees.html" class="nav-link">School Fees</a></li>
+                <li><a href="results.html" class="nav-link">Results</a></li>
+                <li><a href="students.html" class="nav-link active">Students</a></li>
+                <li><a href="teachers.html" class="nav-link">Teachers</a></li>
+            </ul>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="header-background">
+            <div class="floating-shapes">
+                <div class="shape shape-1"></div>
+                <div class="shape shape-2"></div>
+                <div class="shape shape-3"></div>
+                <div class="shape shape-4"></div>
+            </div>
+        </div>
+        <div class="container">
+            <div class="header-content" data-aos="fade-up">
+                <h1 class="page-title gradient-text">Students Data</h1>
+                <p class="page-subtitle">Comprehensive student information and management system</p>
+                <div class="breadcrumb">
+                    <a href="../index.html"><i class="fas fa-home"></i> Home</a>
+                    <span><i class="fas fa-chevron-right"></i></span>
+                    <span>Students</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Student Statistics -->
+    <section class="student-stats">
+        <div class="container">
+            <div class="stats-grid" data-aos="slide-up" data-aos-delay="200">
+                <div class="stat-card total-students">
+                    <div class="stat-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <div class="stat-content">
+                        <div class="stat-number">1,247</div>
+                        <div class="stat-label">Total Students</div>
+                        <div class="stat-change">+12% this year</div>
+                    </div>
+                </div>
+                
+                <div class="stat-card active-students">
+                    <div class="stat-icon">
+                        <i class="fas fa-user-check"></i>
+                    </div>
+                    <div class="stat-content">
+                        <div class="stat-number">1,198</div>
+                        <div class="stat-label">Active Students</div>
+                        <div class="stat-change">96% active rate</div>
+                    </div>
+                </div>
+                
+                <div class="stat-card new-admissions">
+                    <div class="stat-icon">
+                        <i class="fas fa-user-plus"></i>
+                    </div>
+                    <div class="stat-content">
+                        <div class="stat-number">156</div>
+                        <div class="stat-label">New Admissions</div>
+                        <div class="stat-change">This semester</div>
+                    </div>
+                </div>
+                
+                <div class="stat-card grade-distribution">
+                    <div class="stat-icon">
+                        <i class="fas fa-chart-pie"></i>
+                    </div>
+                    <div class="stat-content">
+                        <div class="stat-number">5</div>
+                        <div class="stat-label">Grade Levels</div>
+                        <div class="stat-change">Balanced distribution</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Filters and Search -->
+    <section class="student-filters">
+        <div class="container">
+            <div class="filters-container" data-aos="slide-up" data-aos-delay="300">
+                <div class="filters-header">
+                    <h3><i class="fas fa-filter"></i> Filter & Search Students</h3>
+                    <p>Use the filters below to find specific students or groups</p>
+                </div>
+                
+                <div class="filters-grid">
+                    <div class="filter-group">
+                        <label for="student-search">
+                            <i class="fas fa-search"></i>
+                            Search Students
+                        </label>
+                        <input type="text" id="student-search" class="filter-input" placeholder="Search by name or ID..." onkeyup="filterStudents()">
+                    </div>
+                    
+                    <div class="filter-group">
+                        <label for="grade-filter">
+                            <i class="fas fa-layer-group"></i>
+                            Grade Level
+                        </label>
+                        <select id="grade-filter" class="filter-input" onchange="filterStudents()">
+                            <option value="">All Grades</option>
+                            <option value="Grade 1">Grade 1</option>
+                            <option value="Grade 2">Grade 2</option>
+                            <option value="Grade 3">Grade 3</option>
+                            <option value="Grade 4">Grade 4</option>
+                            <option value="Grade 5">Grade 5</option>
+                        </select>
+                    </div>
+                    
+                    <div class="filter-group">
+                        <label for="class-filter">
+                            <i class="fas fa-chalkboard"></i>
+                            Class Section
+                        </label>
+                        <select id="class-filter" class="filter-input" onchange="filterStudents()">
+                            <option value="">All Classes</option>
+                            <option value="Class A">Class A</option>
+                            <option value="Class B">Class B</option>
+                            <option value="Class C">Class C</option>
+                            <option value="Class D">Class D</option>
+                        </select>
+                    </div>
+                    
+                    <div class="filter-group">
+                        <label for="status-filter">
+                            <i class="fas fa-toggle-on"></i>
+                            Status
+                        </label>
+                        <select id="status-filter" class="filter-input" onchange="filterStudents()">
+                            <option value="">All Status</option>
+                            <option value="Active">Active</option>
+                            <option value="Inactive">Inactive</option>
+                            <option value="Graduated">Graduated</option>
+                        </select>
+                    </div>
+                </div>
+                
+                <div class="filter-actions">
+                    <button class="btn-reset" onclick="resetFilters()">
+                        <i class="fas fa-undo"></i>
+                        Reset Filters
+                    </button>
+                    <button class="btn-export">
+                        <i class="fas fa-download"></i>
+                        Export Data
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Students Table -->
+    <section class="students-table-section">
+        <div class="container">
+            <div class="table-container" data-aos="slide-up" data-aos-delay="400">
+                <div class="table-header">
+                    <h3><i class="fas fa-table"></i> Students Directory</h3>
+                    <div class="table-info">
+                        <span id="results-count">Showing 12 of 1,247 students</span>
+                    </div>
+                </div>
+                
+                <div class="table-wrapper">
+                    <table class="students-table" id="students-table">
+                        <thead>
+                            <tr>
+                                <th>Student Info</th>
+                                <th>Student ID</th>
+                                <th>Grade & Class</th>
+                                <th>Age</th>
+                                <th>Contact</th>
+                                <th>Status</th>
+                                <th>Actions</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr data-grade="Grade 1" data-class="Class A" data-status="Active">
+                                <td>
+                                    <div class="student-info">
+                                        <div class="student-avatar">
+                                            <i class="fas fa-user"></i>
+                                        </div>
+                                        <div class="student-details">
+                                            <div class="student-name">Ahmed Hassan</div>
+                                            <div class="student-email">ahmed.hassan@email.com</div>
+                                        </div>
+                                    </div>
+                                </td>
+                                <td><span class="student-id">STU001</span></td>
+                                <td>
+                                    <div class="grade-class">
+                                        <span class="grade-badge grade-1">Grade 1</span>
+                                        <span class="class-badge">Class A</span>
+                                    </div>
+                                </td>
+                                <td><span class="age">7 years</span></td>
+                                <td>
+                                    <div class="contact-info">
+                                        <div class="contact-item">
+                                            <i class="fas fa-phone"></i>
+                                            <span>+1-555-0101</span>
+                                        </div>
+                                        <div class="contact-item">
+                                            <i class="fas fa-user-friends"></i>
+                                            <span>Sarah Hassan</span>
+                                        </div>
+                                    </div>
+                                </td>
+                                <td><span class="status active">Active</span></td>
+                                <td>
+                                    <div class="action-buttons">
+                                        <button class="action-btn view" title="View Profile">
+                                            <i class="fas fa-eye"></i>
+                                        </button>
+                                        <button class="action-btn edit" title="Edit Info">
+                                            <i class="fas fa-edit"></i>
+                                        </button>
+                                        <button class="action-btn message" title="Send Message">
+                                            <i class="fas fa-envelope"></i>
+                                        </button>
+                                    </div>
+                                </td>
+                            </tr>
+                            
+                            <tr data-grade="Grade 1" data-class="Class A" data-status="Active">
+                                <td>
+                                    <div class="student-info">
+                                        <div class="student-avatar">
+                                            <i class="fas fa-user"></i>
+                                        </div>
+                                        <div class="student-details">
+                                            <div class="student-name">Fatima Ali</div>
+                                            <div class="student-email">fatima.ali@email.com</div>
+                                        </div>
+                                    </div>
+                                </td>
+                                <td><span class="student-id">STU002</span></td>
+                                <td>
+                                    <div class="grade-class">
+                                        <span class="grade-badge grade-1">Grade 1</span>
+                                        <span class="class-badge">Class A</span>
+                                    </div>
+                                </td>
+                                <td><span class="age">6 years</span></td>
+                                <td>
+                                    <div class="contact-info">
+                                        <div class="contact-item">
+                                            <i class="fas fa-phone"></i>
+                                            <span>+1-555-0102</span>
+                                        </div>
+                                        <div class="contact-item">
+                                            <i class="fas fa-user-friends"></i>
+                                            <span>Omar Ali</span>
+                                        </div>
+                                    </div>
+                                </td>
+                                <td><span class="status active">Active</span></td>
+                                <td>
+                                    <div class="action-buttons">
+                                        <button class="action-btn view" title="View Profile">
+                                            <i class="fas fa-eye"></i>
+                                        </button>
+                                        <button class="action-btn edit" title="Edit Info">
+                                            <i class="fas fa-edit"></i>
+                                        </button>
+                                        <button class="action-btn message" title="Send Message">
+                                            <i class="fas fa-envelope"></i>
+                                        </button>
+                                    </div>
+                                </td>
+                            </tr>
+                            
+                            <tr data-grade="Grade 2" data-class="Class B" data-status="Active">
+                                <td>
+                                    <div class="student-info">
+                                        <div class="student-avatar">
+                                            <i class="fas fa-user"></i>
+                                        </div>
+                                        <div class="student-details">
+                                            <div class="student-name">Omar Mohamed</div>
+                                            <div class="student-email">omar.mohamed@email.com</div>
+                                        </div>
+                                    </div>
+                                </td>
+                                <td><span class="student-id">STU003</span></td>
+                                <td>
+                                    <div class="grade-class">
+                                        <span class="grade-badge grade-2">Grade 2</span>
+                                        <span class="class-badge">Class B</span>
+                                    </div>
+                                </td>
+                                <td><span class="age">8 years</span></td>
+                                <td>
+                                    <div class="contact-info">
+                                        <div class="contact-item">
+                                            <i class="fas fa-phone"></i>
+                                            <span>+1-555-0103</span>
+                                        </div>
+                                        <div class="contact-item">
+                                            <i class="fas fa-user-friends"></i>
+                                            <span>Layla Mohamed</span>
+                                        </div>
+                                    </div>
+                                </td>
+                                <td><span class="status active">Active</span></td>
+                                <td>
+                                    <div class="action-buttons">
+                                        <button class="action-btn view" title="View Profile">
+                                            <i class="fas fa-eye"></i>
+                                        </button>
+                                        <button class="action-btn edit" title="Edit Info">
+                                            <i class="fas fa-edit"></i>
+                                        </button>
+                                        <button class="action-btn message" title="Send Message">
+                                            <i class="fas fa-envelope"></i>
+                                        </button>
+                                    </div>
+                                </td>
+                            </tr>
+                            
+                            <tr data-grade="Grade 3" data-class="Class C" data-status="Inactive">
+                                <td>
+                                    <div class="student-info">
+                                        <div class="student-avatar">
+                                            <i class="fas fa-user"></i>
+                                        </div>
+                                        <div class="student-details">
+                                            <div class="student-name">Youssef Ahmed</div>
+                                            <div class="student-email">youssef.ahmed@email.com</div>
+                                        </div>
+                                    </div>
+                                </td>
+                                <td><span class="student-id">STU004</span></td>
+                                <td>
+                                    <div class="grade-class">
+                                        <span class="grade-badge grade-3">Grade 3</span>
+                                        <span class="class-badge">Class C</span>
+                                    </div>
+                                </td>
+                                <td><span class="age">9 years</span></td>
+                                <td>
+                                    <div class="contact-info">
+                                        <div class="contact-item">
+                                            <i class="fas fa-phone"></i>
+                                            <span>+1-555-0104</span>
+                                        </div>
+                                        <div class="contact-item">
+                                            <i class="fas fa-user-friends"></i>
+                                            <span>Amina Ahmed</span>
+                                        </div>
+                                    </div>
+                                </td>
+                                <td><span class="status inactive">Inactive</span></td>
+                                <td>
+                                    <div class="action-buttons">
+                                        <button class="action-btn view" title="View Profile">
+                                            <i class="fas fa-eye"></i>
+                                        </button>
+                                        <button class="action-btn edit" title="Edit Info">
+                                            <i class="fas fa-edit"></i>
+                                        </button>
+                                        <button class="action-btn message" title="Send Message">
+                                            <i class="fas fa-envelope"></i>
+                                        </button>
+                                    </div>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+                
+                <div class="table-pagination">
+                    <div class="pagination-info">
+                        <span>Showing 1-4 of 1,247 students</span>
+                    </div>
+                    <div class="pagination-controls">
+                        <button class="pagination-btn" disabled>
+                            <i class="fas fa-chevron-left"></i>
+                        </button>
+                        <button class="pagination-btn active">1</button>
+                        <button class="pagination-btn">2</button>
+                        <button class="pagination-btn">3</button>
+                        <button class="pagination-btn">...</button>
+                        <button class="pagination-btn">312</button>
+                        <button class="pagination-btn">
+                            <i class="fas fa-chevron-right"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-background"></div>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <i class="fas fa-graduation-cap"></i>
+                        <span>Alex School</span>
+                    </div>
+                    <p>Empowering minds, shaping futures. Alex School is committed to providing world-class education with innovative teaching methods and state-of-the-art facilities.</p>
+                    <div class="social-links">
+                        <a href="#" class="social-link"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="../index.html">Home</a></li>
+                        <li><a href="attendance.html">Attendance</a></li>
+                        <li><a href="fees.html">School Fees</a></li>
+                        <li><a href="results.html">Results</a></li>
+                        <li><a href="students.html">Students</a></li>
+                        <li><a href="teachers.html">Teachers</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact Info</h4>
+                    <div class="contact-info">
+                        <div class="contact-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>123 Education Street, Learning City, LC 12345</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-phone"></i>
+                            <span>+1 (555) 123-4567</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <span>info@alexschool.edu</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-clock"></i>
+                            <span>Mon - Fri: 8:00 AM - 4:00 PM</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Alex School. All rights reserved. | Designed with ❤️ for Education</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating Action Button -->
+    <div class="fab-container">
+        <div class="fab-main">
+            <i class="fas fa-comments"></i>
+        </div>
+        <div class="fab-options">
+            <a href="https://wa.me/01066883114" class="fab-option" data-tooltip="WhatsApp">
+                <i class="fab fa-whatsapp"></i>
+            </a>
+            <a href="tel:+1234567890" class="fab-option" data-tooltip="Call Us">
+                <i class="fas fa-phone"></i>
+            </a>
+            <a href="mailto:info@alexacademy.edu" class="fab-option" data-tooltip="Email">
+                <i class="fas fa-envelope"></i>
+            </a>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="../js/script.js"></script>
+</body>
+</html>

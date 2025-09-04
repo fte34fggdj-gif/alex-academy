@@ -1,0 +1,586 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Teachers - Alex School</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <i class="fas fa-graduation-cap"></i>
+                <span>Alex Academy</span>
+            </div>
+            <ul class="nav-menu" id="nav-menu">
+                <li><a href="../index.html" class="nav-link">Home</a></li>
+                <li><a href="attendance.html" class="nav-link">Attendance</a></li>
+                <li><a href="fees.html" class="nav-link">School Fees</a></li>
+                <li><a href="results.html" class="nav-link">Results</a></li>
+                <li><a href="students.html" class="nav-link">Students</a></li>
+                <li><a href="teachers.html" class="nav-link active">Teachers</a></li>
+            </ul>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="header-background">
+            <div class="floating-shapes">
+                <div class="shape shape-1"></div>
+                <div class="shape shape-2"></div>
+                <div class="shape shape-3"></div>
+                <div class="shape shape-4"></div>
+            </div>
+        </div>
+        <div class="container">
+            <div class="header-content" data-aos="fade-up">
+                <h1 class="page-title gradient-text">Our Teachers</h1>
+                <p class="page-subtitle">Meet our dedicated and experienced faculty members</p>
+                <div class="breadcrumb">
+                    <a href="../index.html"><i class="fas fa-home"></i> Home</a>
+                    <span><i class="fas fa-chevron-right"></i></span>
+                    <span>Teachers</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Faculty Statistics -->
+    <section class="faculty-stats">
+        <div class="container">
+            <div class="stats-grid" data-aos="slide-up" data-aos-delay="200">
+                <div class="stat-card total-teachers">
+                    <div class="stat-icon">
+                        <i class="fas fa-chalkboard-teacher"></i>
+                    </div>
+                    <div class="stat-content">
+                        <div class="stat-number">45</div>
+                        <div class="stat-label">Total Teachers</div>
+                        <div class="stat-change">Qualified educators</div>
+                    </div>
+                </div>
+                
+                <div class="stat-card experienced-faculty">
+                    <div class="stat-icon">
+                        <i class="fas fa-medal"></i>
+                    </div>
+                    <div class="stat-content">
+                        <div class="stat-number">38</div>
+                        <div class="stat-label">Experienced Faculty</div>
+                        <div class="stat-change">5+ years experience</div>
+                    </div>
+                </div>
+                
+                <div class="stat-card advanced-degrees">
+                    <div class="stat-icon">
+                        <i class="fas fa-user-graduate"></i>
+                    </div>
+                    <div class="stat-content">
+                        <div class="stat-number">32</div>
+                        <div class="stat-label">Advanced Degrees</div>
+                        <div class="stat-change">Masters & PhD holders</div>
+                    </div>
+                </div>
+                
+                <div class="stat-card student-ratio">
+                    <div class="stat-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <div class="stat-content">
+                        <div class="stat-number">1:15</div>
+                        <div class="stat-label">Teacher-Student Ratio</div>
+                        <div class="stat-change">Optimal class sizes</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Department Filters -->
+    <section class="department-filters">
+        <div class="container">
+            <div class="filters-container" data-aos="slide-up" data-aos-delay="300">
+                <h3><i class="fas fa-filter"></i> Filter by Department</h3>
+                <div class="filter-buttons">
+                    <button class="filter-btn active" data-department="all">
+                        <i class="fas fa-th-large"></i>
+                        All Departments
+                    </button>
+                    <button class="filter-btn" data-department="mathematics">
+                        <i class="fas fa-calculator"></i>
+                        Mathematics
+                    </button>
+                    <button class="filter-btn" data-department="english">
+                        <i class="fas fa-book"></i>
+                        English
+                    </button>
+                    <button class="filter-btn" data-department="science">
+                        <i class="fas fa-flask"></i>
+                        Science
+                    </button>
+                    <button class="filter-btn" data-department="arts">
+                        <i class="fas fa-palette"></i>
+                        Arts
+                    </button>
+                    <button class="filter-btn" data-department="sports">
+                        <i class="fas fa-running"></i>
+                        Physical Education
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Teachers Grid -->
+    <section class="teachers-grid-section">
+        <div class="container">
+            <div class="teachers-grid" id="teachers-grid">
+                <!-- Mathematics Department -->
+                <div class="teacher-card" data-department="mathematics" data-aos="zoom-in" data-aos-delay="100">
+                    <div class="teacher-image">
+                        <div class="teacher-avatar">
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <div class="teacher-overlay">
+                            <div class="social-links">
+                                <a href="#" class="social-link"><i class="fab fa-linkedin"></i></a>
+                                <a href="#" class="social-link"><i class="fas fa-envelope"></i></a>
+                                <a href="#" class="social-link"><i class="fas fa-phone"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="teacher-info">
+                        <h4 class="teacher-name">Dr. Sarah Johnson</h4>
+                        <p class="teacher-title">Head of Mathematics</p>
+                        <div class="teacher-department">
+                            <span class="department-badge mathematics">Mathematics</span>
+                        </div>
+                        <div class="teacher-details">
+                            <div class="detail-item">
+                                <i class="fas fa-graduation-cap"></i>
+                                <span>PhD in Mathematics</span>
+                            </div>
+                            <div class="detail-item">
+                                <i class="fas fa-calendar"></i>
+                                <span>12 years experience</span>
+                            </div>
+                            <div class="detail-item">
+                                <i class="fas fa-star"></i>
+                                <span>4.9/5 rating</span>
+                            </div>
+                        </div>
+                        <p class="teacher-bio">Passionate about making mathematics accessible and engaging for all students through innovative teaching methods.</p>
+                        <div class="teacher-actions">
+                            <button class="action-btn primary">
+                                <i class="fas fa-envelope"></i>
+                                Contact
+                            </button>
+                            <button class="action-btn secondary">
+                                <i class="fas fa-calendar-check"></i>
+                                Schedule
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- English Department -->
+                <div class="teacher-card" data-department="english" data-aos="zoom-in" data-aos-delay="200">
+                    <div class="teacher-image">
+                        <div class="teacher-avatar">
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <div class="teacher-overlay">
+                            <div class="social-links">
+                                <a href="#" class="social-link"><i class="fab fa-linkedin"></i></a>
+                                <a href="#" class="social-link"><i class="fas fa-envelope"></i></a>
+                                <a href="#" class="social-link"><i class="fas fa-phone"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="teacher-info">
+                        <h4 class="teacher-name">Prof. Michael Chen</h4>
+                        <p class="teacher-title">English Literature Teacher</p>
+                        <div class="teacher-department">
+                            <span class="department-badge english">English</span>
+                        </div>
+                        <div class="teacher-details">
+                            <div class="detail-item">
+                                <i class="fas fa-graduation-cap"></i>
+                                <span>MA in English Literature</span>
+                            </div>
+                            <div class="detail-item">
+                                <i class="fas fa-calendar"></i>
+                                <span>8 years experience</span>
+                            </div>
+                            <div class="detail-item">
+                                <i class="fas fa-star"></i>
+                                <span>4.8/5 rating</span>
+                            </div>
+                        </div>
+                        <p class="teacher-bio">Dedicated to fostering critical thinking and creative expression through literature and writing.</p>
+                        <div class="teacher-actions">
+                            <button class="action-btn primary">
+                                <i class="fas fa-envelope"></i>
+                                Contact
+                            </button>
+                            <button class="action-btn secondary">
+                                <i class="fas fa-calendar-check"></i>
+                                Schedule
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Science Department -->
+                <div class="teacher-card" data-department="science" data-aos="zoom-in" data-aos-delay="300">
+                    <div class="teacher-image">
+                        <div class="teacher-avatar">
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <div class="teacher-overlay">
+                            <div class="social-links">
+                                <a href="#" class="social-link"><i class="fab fa-linkedin"></i></a>
+                                <a href="#" class="social-link"><i class="fas fa-envelope"></i></a>
+                                <a href="#" class="social-link"><i class="fas fa-phone"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="teacher-info">
+                        <h4 class="teacher-name">Dr. Emily Rodriguez</h4>
+                        <p class="teacher-title">Science Department Head</p>
+                        <div class="teacher-department">
+                            <span class="department-badge science">Science</span>
+                        </div>
+                        <div class="teacher-details">
+                            <div class="detail-item">
+                                <i class="fas fa-graduation-cap"></i>
+                                <span>PhD in Biology</span>
+                            </div>
+                            <div class="detail-item">
+                                <i class="fas fa-calendar"></i>
+                                <span>15 years experience</span>
+                            </div>
+                            <div class="detail-item">
+                                <i class="fas fa-star"></i>
+                                <span>4.9/5 rating</span>
+                            </div>
+                        </div>
+                        <p class="teacher-bio">Inspiring the next generation of scientists through hands-on experiments and real-world applications.</p>
+                        <div class="teacher-actions">
+                            <button class="action-btn primary">
+                                <i class="fas fa-envelope"></i>
+                                Contact
+                            </button>
+                            <button class="action-btn secondary">
+                                <i class="fas fa-calendar-check"></i>
+                                Schedule
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Arts Department -->
+                <div class="teacher-card" data-department="arts" data-aos="zoom-in" data-aos-delay="400">
+                    <div class="teacher-image">
+                        <div class="teacher-avatar">
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <div class="teacher-overlay">
+                            <div class="social-links">
+                                <a href="#" class="social-link"><i class="fab fa-linkedin"></i></a>
+                                <a href="#" class="social-link"><i class="fas fa-envelope"></i></a>
+                                <a href="#" class="social-link"><i class="fas fa-phone"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="teacher-info">
+                        <h4 class="teacher-name">Ms. Lisa Thompson</h4>
+                        <p class="teacher-title">Art & Creative Director</p>
+                        <div class="teacher-department">
+                            <span class="department-badge arts">Arts</span>
+                        </div>
+                        <div class="teacher-details">
+                            <div class="detail-item">
+                                <i class="fas fa-graduation-cap"></i>
+                                <span>MFA in Fine Arts</span>
+                            </div>
+                            <div class="detail-item">
+                                <i class="fas fa-calendar"></i>
+                                <span>10 years experience</span>
+                            </div>
+                            <div class="detail-item">
+                                <i class="fas fa-star"></i>
+                                <span>4.7/5 rating</span>
+                            </div>
+                        </div>
+                        <p class="teacher-bio">Nurturing creativity and artistic expression while building technical skills and artistic confidence.</p>
+                        <div class="teacher-actions">
+                            <button class="action-btn primary">
+                                <i class="fas fa-envelope"></i>
+                                Contact
+                            </button>
+                            <button class="action-btn secondary">
+                                <i class="fas fa-calendar-check"></i>
+                                Schedule
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Sports Department -->
+                <div class="teacher-card" data-department="sports" data-aos="zoom-in" data-aos-delay="500">
+                    <div class="teacher-image">
+                        <div class="teacher-avatar">
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <div class="teacher-overlay">
+                            <div class="social-links">
+                                <a href="#" class="social-link"><i class="fab fa-linkedin"></i></a>
+                                <a href="#" class="social-link"><i class="fas fa-envelope"></i></a>
+                                <a href="#" class="social-link"><i class="fas fa-phone"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="teacher-info">
+                        <h4 class="teacher-name">Coach David Wilson</h4>
+                        <p class="teacher-title">Physical Education Director</p>
+                        <div class="teacher-department">
+                            <span class="department-badge sports">Physical Education</span>
+                        </div>
+                        <div class="teacher-details">
+                            <div class="detail-item">
+                                <i class="fas fa-graduation-cap"></i>
+                                <span>BS in Kinesiology</span>
+                            </div>
+                            <div class="detail-item">
+                                <i class="fas fa-calendar"></i>
+                                <span>11 years experience</span>
+                            </div>
+                            <div class="detail-item">
+                                <i class="fas fa-star"></i>
+                                <span>4.8/5 rating</span>
+                            </div>
+                        </div>
+                        <p class="teacher-bio">Promoting physical fitness, teamwork, and healthy lifestyle habits through engaging sports activities.</p>
+                        <div class="teacher-actions">
+                            <button class="action-btn primary">
+                                <i class="fas fa-envelope"></i>
+                                Contact
+                            </button>
+                            <button class="action-btn secondary">
+                                <i class="fas fa-calendar-check"></i>
+                                Schedule
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Mathematics Department -->
+                <div class="teacher-card" data-department="mathematics" data-aos="zoom-in" data-aos-delay="600">
+                    <div class="teacher-image">
+                        <div class="teacher-avatar">
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <div class="teacher-overlay">
+                            <div class="social-links">
+                                <a href="#" class="social-link"><i class="fab fa-linkedin"></i></a>
+                                <a href="#" class="social-link"><i class="fas fa-envelope"></i></a>
+                                <a href="#" class="social-link"><i class="fas fa-phone"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="teacher-info">
+                        <h4 class="teacher-name">Mr. Ahmed Hassan</h4>
+                        <p class="teacher-title">Mathematics Teacher</p>
+                        <div class="teacher-department">
+                            <span class="department-badge mathematics">Mathematics</span>
+                        </div>
+                        <div class="teacher-details">
+                            <div class="detail-item">
+                                <i class="fas fa-graduation-cap"></i>
+                                <span>MS in Mathematics</span>
+                            </div>
+                            <div class="detail-item">
+                                <i class="fas fa-calendar"></i>
+                                <span>6 years experience</span>
+                            </div>
+                            <div class="detail-item">
+                                <i class="fas fa-star"></i>
+                                <span>4.6/5 rating</span>
+                            </div>
+                        </div>
+                        <p class="teacher-bio">Making complex mathematical concepts simple and enjoyable through practical examples and interactive learning.</p>
+                        <div class="teacher-actions">
+                            <button class="action-btn primary">
+                                <i class="fas fa-envelope"></i>
+                                Contact
+                            </button>
+                            <button class="action-btn secondary">
+                                <i class="fas fa-calendar-check"></i>
+                                Schedule
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Join Our Team -->
+    <section class="join-team">
+        <div class="container">
+            <div class="join-content" data-aos="fade-up">
+                <div class="join-text">
+                    <h2>Join Our Teaching Team</h2>
+                    <p>We're always looking for passionate educators who share our commitment to excellence in education. Join our dynamic team and make a difference in students' lives.</p>
+                    
+                    <div class="join-benefits">
+                        <div class="benefit-item">
+                            <div class="benefit-icon">
+                                <i class="fas fa-dollar-sign"></i>
+                            </div>
+                            <div class="benefit-info">
+                                <h4>Competitive Salary</h4>
+                                <p>Above-market compensation packages with performance bonuses</p>
+                            </div>
+                        </div>
+                        
+                        <div class="benefit-item">
+                            <div class="benefit-icon">
+                                <i class="fas fa-user-graduate"></i>
+                            </div>
+                            <div class="benefit-info">
+                                <h4>Professional Development</h4>
+                                <p>Continuous learning opportunities and career advancement</p>
+                            </div>
+                        </div>
+                        
+                        <div class="benefit-item">
+                            <div class="benefit-icon">
+                                <i class="fas fa-heart"></i>
+                            </div>
+                            <div class="benefit-info">
+                                <h4>Supportive Environment</h4>
+                                <p>Collaborative culture with excellent work-life balance</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="join-actions">
+                        <button class="btn-primary">Apply Now</button>
+                        <button class="btn-secondary">View Openings</button>
+                    </div>
+                </div>
+                
+                <div class="join-visual" data-aos="slide-left" data-aos-delay="300">
+                    <div class="join-stats">
+                        <div class="stat-item">
+                            <div class="stat-number">95%</div>
+                            <div class="stat-label">Teacher Satisfaction</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number">3.2</div>
+                            <div class="stat-label">Average Tenure (Years)</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number">100%</div>
+                            <div class="stat-label">Professional Development</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-background"></div>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <i class="fas fa-graduation-cap"></i>
+                        <span>Alex Academy</span>
+                    </div>
+                    <p>Empowering minds, shaping futures. Alex Academy is committed to providing world-class education with innovative teaching methods and state-of-the-art facilities.</p>
+                    <div class="social-links">
+                        <a href="#" class="social-link"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="../index.html">Home</a></li>
+                        <li><a href="attendance.html">Attendance</a></li>
+                        <li><a href="fees.html">School Fees</a></li>
+                        <li><a href="results.html">Results</a></li>
+                        <li><a href="students.html">Students</a></li>
+                        <li><a href="teachers.html">Teachers</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact Info</h4>
+                    <div class="contact-info">
+                        <div class="contact-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>123 Education Street, Learning City, LC 12345</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-phone"></i>
+                            <span>+1 (555) 123-4567</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <span>info@alexacademy.edu</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-clock"></i>
+                            <span>Mon - Fri: 8:00 AM - 4:00 PM</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Alex Academy. All rights reserved. | Designed with ❤️ for Education</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating Action Button -->
+    <div class="fab-container">
+        <div class="fab-main">
+            <i class="fas fa-comments"></i>
+        </div>
+        <div class="fab-options">
+            <a href="https://wa.me/01066883114" class="fab-option" data-tooltip="WhatsApp">
+                <i class="fab fa-whatsapp"></i>
+            </a>
+            <a href="tel:+1234567890" class="fab-option" data-tooltip="Call Us">
+                <i class="fas fa-phone"></i>
+            </a>
+            <a href="mailto:info@alexacademy.edu" class="fab-option" data-tooltip="Email">
+                <i class="fas fa-envelope"></i>
+            </a>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="../js/script.js"></script>
+</body>
+</html>

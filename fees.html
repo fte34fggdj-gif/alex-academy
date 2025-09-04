@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>School Fees - Alex School</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <i class="fas fa-graduation-cap"></i>
+                <span>Alex School</span>
+            </div>
+            <ul class="nav-menu" id="nav-menu">
+                <li><a href="../index.html" class="nav-link">Home</a></li>
+                <li><a href="attendance.html" class="nav-link">Attendance</a></li>
+                <li><a href="fees.html" class="nav-link active">School Fees</a></li>
+                <li><a href="results.html" class="nav-link">Results</a></li>
+                <li><a href="students.html" class="nav-link">Students</a></li>
+                <li><a href="teachers.html" class="nav-link">Teachers</a></li>
+            </ul>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="header-background">
+            <div class="floating-shapes">
+                <div class="shape shape-1"></div>
+                <div class="shape shape-2"></div>
+                <div class="shape shape-3"></div>
+                <div class="shape shape-4"></div>
+            </div>
+        </div>
+        <div class="container">
+            <div class="header-content" data-aos="fade-up">
+                <h1 class="page-title gradient-text">School Fees</h1>
+                <p class="page-subtitle">Transparent fee structure and payment options</p>
+                <div class="breadcrumb">
+                    <a href="../index.html"><i class="fas fa-home"></i> Home</a>
+                    <span><i class="fas fa-chevron-right"></i></span>
+                    <span>School Fees</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Fee Calculator -->
+    <section class="fee-calculator">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <h2 class="section-title">Fee Calculator</h2>
+                <p class="section-subtitle">Calculate fees based on grade and payment method</p>
+            </div>
+            
+            <div class="calculator-container" data-aos="slide-up" data-aos-delay="200">
+                <div class="calculator-card">
+                    <div class="calculator-header">
+                        <div class="calculator-icon">
+                            <i class="fas fa-calculator"></i>
+                        </div>
+                        <h3>Calculate Your Fees</h3>
+                        <p>Select your grade and preferred payment method to see the fee breakdown</p>
+                    </div>
+                    
+                    <div class="calculator-form">
+                        <div class="form-group">
+                            <label for="fee-grade">
+                                <i class="fas fa-layer-group"></i>
+                                Select Grade
+                            </label>
+                            <select id="fee-grade" class="form-input">
+                                <option value="">Choose Grade</option>
+                                <option value="grade-1">Grade 1</option>
+                                <option value="grade-2">Grade 2</option>
+                                <option value="grade-3">Grade 3</option>
+                                <option value="grade-4">Grade 4</option>
+                                <option value="grade-5">Grade 5</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="payment-method">
+                                <i class="fas fa-credit-card"></i>
+                                Payment Method
+                            </label>
+                            <select id="payment-method" class="form-input">
+                                <option value="">Choose Payment Method</option>
+                                <option value="monthly">Monthly Payment</option>
+                                <option value="semester">Semester Payment (5% Discount)</option>
+                                <option value="annual">Annual Payment (10% Discount)</option>
+                            </select>
+                        </div>
+                        
+                        <button class="calculate-btn" onclick="calculateFees()">
+                            <i class="fas fa-calculator"></i>
+                            Calculate Fees
+                        </button>
+                    </div>
+                    
+                    <div id="fee-result" class="fee-result"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Fee Structure -->
+    <section class="fee-structure">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <h2 class="section-title">Fee Structure</h2>
+                <p class="section-subtitle">Detailed breakdown of all fees by grade level</p>
+            </div>
+            
+            <div class="fee-table-container" data-aos="slide-up" data-aos-delay="300">
+                <div class="table-wrapper">
+                    <table class="fee-table">
+                        <thead>
+                            <tr>
+                                <th>Grade Level</th>
+                                <th>Tuition Fee</th>
+                                <th>Books & Materials</th>
+                                <th>Activities</th>
+                                <th>Transport</th>
+                                <th>Total (Monthly)</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr data-aos="fade-up" data-aos-delay="100">
+                                <td>
+                                    <div class="grade-info">
+                                        <span class="grade-badge grade-1">Grade 1</span>
+                                        <small>Ages 6-7</small>
+                                    </div>
+                                </td>
+                                <td class="fee-amount">$5,000</td>
+                                <td class="fee-amount">$500</td>
+                                <td class="fee-amount">$300</td>
+                                <td class="fee-amount">$800</td>
+                                <td class="fee-total">$6,600</td>
+                            </tr>
+                            <tr data-aos="fade-up" data-aos-delay="200">
+                                <td>
+                                    <div class="grade-info">
+                                        <span class="grade-badge grade-2">Grade 2</span>
+                                        <small>Ages 7-8</small>
+                                    </div>
+                                </td>
+                                <td class="fee-amount">$5,500</td>
+                                <td class="fee-amount">$600</td>
+                                <td class="fee-amount">$350</td>
+                                <td class="fee-amount">$800</td>
+                                <td class="fee-total">$7,250</td>
+                            </tr>
+                            <tr data-aos="fade-up" data-aos-delay="300">
+                                <td>
+                                    <div class="grade-info">
+                                        <span class="grade-badge grade-3">Grade 3</span>
+                                        <small>Ages 8-9</small>
+                                    </div>
+                                </td>
+                                <td class="fee-amount">$6,000</td>
+                                <td class="fee-amount">$700</td>
+                                <td class="fee-amount">$400</td>
+                                <td class="fee-amount">$900</td>
+                                <td class="fee-total">$8,000</td>
+                            </tr>
+                            <tr data-aos="fade-up" data-aos-delay="400">
+                                <td>
+                                    <div class="grade-info">
+                                        <span class="grade-badge grade-4">Grade 4</span>
+                                        <small>Ages 9-10</small>
+                                    </div>
+                                </td>
+                                <td class="fee-amount">$6,500</td>
+                                <td class="fee-amount">$800</td>
+                                <td class="fee-amount">$450</td>
+                                <td class="fee-amount">$900</td>
+                                <td class="fee-total">$8,650</td>
+                            </tr>
+                            <tr data-aos="fade-up" data-aos-delay="500">
+                                <td>
+                                    <div class="grade-info">
+                                        <span class="grade-badge grade-5">Grade 5</span>
+                                        <small>Ages 10-11</small>
+                                    </div>
+                                </td>
+                                <td class="fee-amount">$7,000</td>
+                                <td class="fee-amount">$900</td>
+                                <td class="fee-amount">$500</td>
+                                <td class="fee-amount">$1,000</td>
+                                <td class="fee-total">$9,400</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Payment Options -->
+    <section class="payment-options">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <h2 class="section-title">Payment Options</h2>
+                <p class="section-subtitle">Flexible payment methods to suit your needs</p>
+            </div>
+            
+            <div class="payment-grid" data-aos="slide-up" data-aos-delay="200">
+                <div class="payment-card monthly-card">
+                    <div class="payment-icon">
+                        <i class="fas fa-calendar-alt"></i>
+                    </div>
+                    <h3>Monthly Payment</h3>
+                    <div class="payment-features">
+                        <div class="feature-item">
+                            <i class="fas fa-check"></i>
+                            <span>Pay monthly installments</span>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-check"></i>
+                            <span>No upfront payment required</span>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-check"></i>
+                            <span>Flexible budgeting</span>
+                        </div>
+                    </div>
+                    <div class="payment-note">
+                        <p>Standard monthly fees apply</p>
+                    </div>
+                </div>
+                
+                <div class="payment-card semester-card">
+                    <div class="payment-icon">
+                        <i class="fas fa-calendar-check"></i>
+                    </div>
+                    <h3>Semester Payment</h3>
+                    <div class="payment-discount">5% Discount</div>
+                    <div class="payment-features">
+                        <div class="feature-item">
+                            <i class="fas fa-check"></i>
+                            <span>Pay twice per year</span>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-check"></i>
+                            <span>5% discount on total fees</span>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-check"></i>
+                            <span>Reduced payment frequency</span>
+                        </div>
+                    </div>
+                    <div class="payment-note">
+                        <p>Save money with semester payments</p>
+                    </div>
+                </div>
+                
+                <div class="payment-card annual-card">
+                    <div class="payment-icon">
+                        <i class="fas fa-calendar-plus"></i>
+                    </div>
+                    <h3>Annual Payment</h3>
+                    <div class="payment-discount">10% Discount</div>
+                    <div class="payment-features">
+                        <div class="feature-item">
+                            <i class="fas fa-check"></i>
+                            <span>Pay once per year</span>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-check"></i>
+                            <span>10% discount on total fees</span>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-check"></i>
+                            <span>Maximum savings</span>
+                        </div>
+                    </div>
+                    <div class="payment-note">
+                        <p>Best value for money</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Financial Aid -->
+    <section class="financial-aid">
+        <div class="container">
+            <div class="aid-content" data-aos="fade-up">
+                <div class="aid-text">
+                    <h2>Financial Aid & Scholarships</h2>
+                    <p>We believe every child deserves quality education. Our financial aid program helps families who need support with tuition fees.</p>
+                    
+                    <div class="aid-features">
+                        <div class="aid-feature">
+                            <div class="aid-icon">
+                                <i class="fas fa-graduation-cap"></i>
+                            </div>
+                            <div class="aid-info">
+                                <h4>Merit Scholarships</h4>
+                                <p>Up to 50% tuition reduction for outstanding academic performance</p>
+                            </div>
+                        </div>
+                        
+                        <div class="aid-feature">
+                            <div class="aid-icon">
+                                <i class="fas fa-heart"></i>
+                            </div>
+                            <div class="aid-info">
+                                <h4>Need-Based Aid</h4>
+                                <p>Financial assistance based on family income and circumstances</p>
+                            </div>
+                        </div>
+                        
+                        <div class="aid-feature">
+                            <div class="aid-icon">
+                                <i class="fas fa-users"></i>
+                            </div>
+                            <div class="aid-info">
+                                <h4>Sibling Discounts</h4>
+                                <p>15% discount for families with multiple children enrolled</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="aid-actions">
+                        <button class="btn-primary">Apply for Aid</button>
+                        <button class="btn-secondary">Learn More</button>
+                    </div>
+                </div>
+                
+                <div class="aid-visual" data-aos="slide-left" data-aos-delay="300">
+                    <div class="aid-stats">
+                        <div class="stat-item">
+                            <div class="stat-number">250+</div>
+                            <div class="stat-label">Students Supported</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number">$500K+</div>
+                            <div class="stat-label">Aid Distributed</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number">40%</div>
+                            <div class="stat-label">Students on Aid</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-background"></div>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <i class="fas fa-graduation-cap"></i>
+                        <span>Alex School</span>
+                    </div>
+                    <p>Empowering minds, shaping futures. Alex School is committed to providing world-class education with innovative teaching methods and state-of-the-art facilities.</p>
+                    <div class="social-links">
+                        <a href="#" class="social-link"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="../index.html">Home</a></li>
+                        <li><a href="attendance.html">Attendance</a></li>
+                        <li><a href="fees.html">School Fees</a></li>
+                        <li><a href="results.html">Results</a></li>
+                        <li><a href="students.html">Students</a></li>
+                        <li><a href="teachers.html">Teachers</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact Info</h4>
+                    <div class="contact-info">
+                        <div class="contact-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>123 Education Street, Learning City, LC 12345</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-phone"></i>
+                            <span>+1 (555) 123-4567</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <span>info@alexschool.edu</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-clock"></i>
+                            <span>Mon - Fri: 8:00 AM - 4:00 PM</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Alex School. All rights reserved. | Designed with ❤️ for Education</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating Action Button -->
+    <div class="fab-container">
+        <div class="fab-main">
+            <i class="fas fa-comments"></i>
+        </div>
+        <div class="fab-options">
+            <a href="https://wa.me/01066883114" class="fab-option" data-tooltip="WhatsApp">
+                <i class="fab fa-whatsapp"></i>
+            </a>
+            <a href="tel:+1234567890" class="fab-option" data-tooltip="Call Us">
+                <i class="fas fa-phone"></i>
+            </a>
+            <a href="mailto:info@alexacademy.edu" class="fab-option" data-tooltip="Email">
+                <i class="fas fa-envelope"></i>
+            </a>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="../js/script.js"></script>
+</body>
+</html>
